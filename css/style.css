@@ -1,5 +1,5 @@
 body{
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Arial, Helvetica, Sans-serif;
   font-size: 16px;
   background-color: #f7f1eb; /*very light brown*/
   color: #44352F; /*font color brown*/
@@ -79,7 +79,7 @@ main{
 
 li{
   display: inline-block;
-  width: 30%
+  width: 30%;
 }
 
 h1{
