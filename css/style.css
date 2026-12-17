@@ -69,13 +69,6 @@ main{
   margin: 10px;
 }
 
-.parks img.horizontal {
-  width: auto;
-  height: 222px;
-  object-fit: cover;
-  display: inline-block;
-}
-
 li{
   display: inline-block;
   width: 30%;
