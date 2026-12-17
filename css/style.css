@@ -8,13 +8,13 @@ body{
 }
 
 header{
-  background-color:#365C43; /*dark green*/
+  background-color:#365C43; /*light green*/
   padding:1px;
   margin:0px
 }
 
 nav{
-  background-color: #294936; /*light green*/
+  background-color: #294936; /*dark green*/
   text-align:center;
   padding: 1px;
   margin: 0px;
@@ -33,13 +33,13 @@ nav a {
 }
 
 a {
-  color: #a53535;
+  color: #d03f3f;
   text-decoration: none;
 }
 
 /* When hovering over hyperlinks */
 a:hover {
-  color: #C47754;
+  color: #d89779;
   text-decoration: underline;
 }
 
@@ -97,7 +97,7 @@ p{
 }
 
 footer{
-  background-color: #365C43;
+  background-color: #294936;
   color:white;
   font-size: 15px;
   text-align:center;
