@@ -32,21 +32,24 @@ nav a {
   text-decoration: none;
 }
 
-/* general hyperlinks */
-a {
-  color: #a12610;
-  text-decoration: none;
+nav a:hover {
+  color: #F5EDE4;
 }
 
-/* general hyperlinks hover */
+/* general hyperlinks */
+a {
+  color: #713B32;
+  text-decoration: underline;
+}
+
 a:hover {
-  color: #A04F32;
+  color: #44352F;
 }
 
 /* footer hyperlinks */
 footer a {
   color:white;
-  text-decoration: none;
+  text-decoration: underline;
 }
 
 footer a:hover {
