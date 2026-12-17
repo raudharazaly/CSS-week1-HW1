@@ -38,12 +38,13 @@ nav a:hover {
 
 /* general hyperlinks */
 a {
-  color: #e72907;
+  color: #A04432;
   text-decoration: none;
 }
 
 a:hover {
-  color: #7f2b0a;
+  color: #713B32;
+  text-decoration: underline;
 }
 
 /* footer hyperlinks */
