@@ -70,8 +70,8 @@ main{
 }
 
 .parks img.horizontal {
-  width: 295px;
-  height: 395px;
+  width: auto;
+  height: 222px;
   object-fit: cover;
   display: inline-block;
 }
