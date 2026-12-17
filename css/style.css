@@ -26,21 +26,31 @@ main{
   padding: 20px;
 }
 
-/* All hyperlinks */
+/* nav hyperlinks */
 nav a {
   color: white;
   text-decoration: none;
 }
 
+/* general hyperlinks */
 a {
-  color: #d03f3f;
+  color: #a12610;
   text-decoration: none;
 }
 
-/* When hovering over hyperlinks */
+/* general hyperlinks hover */
 a:hover {
-  color: #d89779;
-  text-decoration: underline;
+  color: #ff9900;
+}
+
+/* footer hyperlinks */
+footer a {
+  color:white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #ff9900;
 }
 
 /*homepage*/
