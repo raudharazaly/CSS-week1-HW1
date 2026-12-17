@@ -1,34 +1,46 @@
 body{
   font-family: Arial, Helvetica, Sans-serif;
   font-size: 16px;
-  background-color: #f7f1eb; /*very light brown*/
+  background-color: #F5EDE4; /*very light brown*/
   color: #44352F; /*font color brown*/
   padding:10px; /*inside space between elements*/
   margin:20px; /*outside space*/
 }
 
 header{
-  background-color:#b02411aa; /*deep peach*/
+  background-color:#365C43; /*dark green*/
   padding:1px;
   margin:0px
 }
 
 nav{
-  background-color: #b36554; /*brown*/
+  background-color: #294936; /*light green*/
   text-align:center;
   padding: 1px;
   margin: 0px;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
 }
 
 main{
   background-color:#FFF8F0; 
   font-size:18px;
   padding: 20px;
+}
+
+/* All hyperlinks */
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+a {
+  color: #a53535;
+  text-decoration: none;
+}
+
+/* When hovering over hyperlinks */
+a:hover {
+  color: #C47754;
+  text-decoration: underline;
 }
 
 /*homepage*/
@@ -85,7 +97,7 @@ p{
 }
 
 footer{
-  background-color: #b36554;
+  background-color: #365C43;
   color:white;
   font-size: 15px;
   text-align:center;
