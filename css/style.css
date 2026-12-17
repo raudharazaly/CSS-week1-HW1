@@ -49,7 +49,7 @@ main{
 }
 
 .neighborhood img{
-  width: 25%;
+  width: 300px;
   height: auto;
   object-fit:cover;
   display: inline-block;
@@ -62,7 +62,7 @@ main{
 }
 
 .parks img{
-  width: 25%;
+  width: 300px;
   height: auto;
   object-fit:cover;
   display: inline-block;
